@@ -1,20 +1,20 @@
 {
-  "name": "pygelf",
-  "package": "pygelf",
-  "version": "1.0.0",
-  "title": "مكتبة pygelf — مكتبة pygelf للغة APL للغة APL",
-  "description": "مكتبة pygelf للغة APL. كلمات عربية للغة APL تلف حزمة pygelf.",
-  "entry": "pygelf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygelf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygelf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygelf"
+ "name": "pygelf",
+ "package": "pygelf",
+ "version": "1.0.0",
+ "title": "مكتبة pygelf للغة APL",
+ "description": "مكتبة pygelf للغة APL. كلمات عربية للغة APL تلف حزمة pygelf.",
+ "entry": "pygelf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygelf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygelf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygelf"
 }
