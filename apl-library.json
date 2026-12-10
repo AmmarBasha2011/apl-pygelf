@@ -3,7 +3,7 @@
  "package": "pygelf",
  "version": "1.0.0",
  "title": "مكتبة pygelf للغة APL",
- "description": "مكتبة pygelf للغة APL. كلمات عربية للغة APL تلف حزمة pygelf.",
+ "description": "إرسال السجلات بصيغة GELF بأسماء عربية: المعالجات والتغليف والتقسيم.",
  "entry": "pygelf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
